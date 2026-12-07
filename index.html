@@ -281,7 +281,9 @@ input,textarea,select{background:var(--card);color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.side,.scrim,.menu,.home-stats .stat{transition:none!important}}
 /* Modern EdTech */
 :root{--bg:#f3f7f6;--card:#fff;--ink:#172d2b;--muted:#536e69;--line:#d9e6e2;--soft:#e4f2ec;--brand:#126c59;--grad:#126c59;--btn:#126c59;--r:14px}
-body.dark{--bg:#101b1a;--card:#192825;--ink:#edf5f1;--muted:#b1c4bc;--line:#354a43;--soft:#253d35;--brand:#9adbc0;--grad:#9adbc0;--btn:#9adbc0}
+body.dark{--bg:#0B1714;--card:#1C332C;--ink:#F2F5F2;--muted:#A7B8B0;--line:color-mix(in srgb,#91DCC1 20%,#142923);--soft:#142923;--brand:#91DCC1;--grad:#91DCC1;--btn:#91DCC1}
+body.dark .side{background:var(--soft)}
+body.dark .btn:not(.line),body.dark .keys .e,body.dark .feat .btn{color:var(--bg)}
 body{line-height:1.6}.main{max-width:1520px}.top h1{font-size:14px;letter-spacing:.01em}.side{border-right:1px solid var(--line)}
 .brand-mark{border:1px solid var(--line);border-radius:12px}.nav button{border-radius:10px}.nav button.on{box-shadow:inset 3px 0 0 var(--brand)}
 .welcome{position:relative;gap:36px;padding:36px;border-radius:18px;overflow:hidden}.welcome-art{order:2;width:230px;flex-basis:230px;border-radius:12px}.welcome-copy{order:1}.welcome .eyebrow{font-size:11px;letter-spacing:.12em}.welcome h2{max-width:620px;font-size:clamp(32px,3.4vw,46px);line-height:1.12;letter-spacing:-.055em;text-wrap:balance}.welcome p{max-width:500px;font-size:15px}.welcome-actions{gap:10px;margin-top:24px}
