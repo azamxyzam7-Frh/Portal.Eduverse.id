@@ -213,6 +213,62 @@ body.dark{--glass:rgba(17,31,36,.76);--glass-accent:rgba(23,52,58,.78);--glass-s
 .material-toolbar{padding:20px;margin-bottom:16px}.material-toolbar .row:last-child{margin-bottom:0}.material-toolbar .row input{max-width:100%}.material-count{margin:0 0 14px;color:var(--muted);font-size:13px}.reading-layout{display:grid;grid-template-columns:minmax(0,1fr) 230px;align-items:start;gap:16px}.reading-card{padding:clamp(22px,4vw,42px)}.reading-card h2{font-size:clamp(27px,3vw,36px);line-height:1.2;margin:20px 0 12px}.reading-card .bd{font-size:15px;line-height:1.85;max-width:72ch}.reading-card h3{scroll-margin-top:24px}.reading-toc{position:sticky;top:20px}.reading-toc h3{margin-bottom:12px}.reading-toc a{display:block;padding:8px 0;color:var(--muted);text-decoration:none;line-height:1.5}.reading-toc a:hover{color:var(--brand)}.reading-next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
 .quiz-wrap{max-width:720px;margin:0 auto}.quiz-intro{text-align:center;padding:36px}.quiz-intro .ico{margin:0 auto 16px}.quiz-intro p{max-width:480px;margin:8px auto 22px;line-height:1.7}.quiz-intro .row{justify-content:center;margin:22px 0 0}.quiz-card{padding:clamp(24px,4vw,40px);animation:rise-in .28s ease both}.quiz-card h2{font-size:clamp(22px,3vw,28px);line-height:1.4;margin:28px 0 20px}.quiz-meta{display:flex;justify-content:space-between;gap:12px;align-items:center}.quiz-card .opt{padding:17px 18px}.quiz-card .bar{height:7px;margin-top:16px}.quiz-feedback{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px}.result-metrics{display:flex;justify-content:center;gap:28px;margin:22px 0}.result-metrics b,.result-metrics span{display:block}.result-metrics b{font-size:20px}.result-metrics span{color:var(--muted);font-size:12px}.profile-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-top:16px}.profile-card{display:flex;gap:16px;align-items:center}.profile-avatar{width:64px;height:64px;display:grid;place-items:center;border-radius:50%;background:var(--soft);color:var(--brand);font-size:26px;font-weight:800;flex:none}.profile-card p{margin:5px 0 0}.achievement{display:flex;gap:12px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.achievement:first-of-type{margin-top:14px}.achievement .ico{width:40px;height:40px}.achievement small{display:block;color:var(--muted)}.achievement.locked{opacity:.65}.empty-state{padding:20px 0 4px;color:var(--muted)}.av{border:0;cursor:pointer}.av:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 @keyframes rise-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}body:not(.calm) .welcome{animation:rise-in .5s ease both}body.calm .quiz-card{animation:none}@media(prefers-reduced-motion:reduce){.welcome,.quiz-card{animation:none!important}}@media(max-width:860px){.reading-layout,.profile-layout{grid-template-columns:1fr}.reading-toc{position:static;grid-row:1}.feature-list{grid-template-columns:1fr 1fr}}@media(max-width:560px){.page-intro{align-items:start;flex-direction:column}.feature-list{grid-template-columns:1fr}.welcome{min-height:0}.quiz-intro{padding:24px}.profile-card{align-items:flex-start}.feature-summary{gap:8px 14px}}
+
+:root{--bg:#f4f7f6;--card:#ffffff;--ink:#19302e;--muted:#5c716f;--line:#dce6e3;--soft:#e8f3ef;--brand:#176c5c;--grad:#176c5c;--btn:#176c5c;--r:12px}
+body.dark{--bg:#101b1a;--card:#192825;--ink:#edf5f1;--muted:#b1c4bc;--line:#354a43;--soft:#253d35;--brand:#9adbc0;--grad:#9adbc0;--btn:#9adbc0}
+body{font-weight:500;letter-spacing:-.01em}
+.side,.welcome,.card:not(.feat),.ibtn,.feat{background-image:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.side{background:var(--card);padding:28px 18px}
+.brand{padding:0 8px 28px;letter-spacing:-.04em}
+.nav:before{padding-bottom:10px;font-size:10px;letter-spacing:.1em}
+.nav button{min-height:44px;font-weight:600}
+.nav button.on{border-color:transparent;font-weight:700}
+.up{background:var(--bg);padding:16px}
+.main{max-width:1480px;padding:28px 40px 56px}
+.top{padding-bottom:20px;margin-bottom:28px}
+.top h1{font-weight:700}
+.card,.card:not(.feat){background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.ibtn{background:var(--card)}
+.btn{min-height:42px;border-radius:8px;font-weight:700}
+.btn.line{border-color:var(--line);background:var(--card);color:var(--ink)}
+body.dark .btn.line{color:var(--ink)}
+.btn.sm{min-height:36px}
+.welcome{min-height:0;margin-bottom:28px;padding:8px 0 2px;border:0;border-radius:0;background:transparent}
+.welcome:after{display:none}
+.welcome-copy{max-width:680px}
+.welcome h2{max-width:650px;font-size:clamp(28px,3vw,38px);line-height:1.2;letter-spacing:-.04em}
+.welcome p{max-width:540px;font-size:15px;line-height:1.65}
+.welcome-actions{margin-top:20px}
+.eyebrow{font-size:11px;letter-spacing:.09em;margin-bottom:8px}
+.home-label{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 12px}
+.home-label h2{font-size:15px;letter-spacing:-.02em;margin:0}
+.home-stats{gap:12px}
+.home-stats .stat{min-height:92px;padding:18px}
+.home-stats .ico{width:38px;height:38px;border-radius:8px}
+.home-stats .stat strong{font-size:22px;letter-spacing:-.04em}
+.home-stats .mut{font-size:13px}
+.section-heading{margin-bottom:16px}
+.section-heading h2{font-size:18px;letter-spacing:-.03em}
+.section-heading p{font-size:13px}
+.subject-grid{gap:6px}
+.subject-option{min-height:60px;border-color:transparent;background:var(--bg);border-radius:8px;padding:10px 12px}
+.subject-option b{font-size:13px;font-weight:700}
+.subject-option small{font-size:12px}
+.subject-option:hover{border-color:var(--line);background:var(--soft)}
+.feat{min-height:190px;background:var(--soft);color:var(--ink)}
+.feat p{color:var(--muted)}
+.feat .btn,body.dark .feat .btn{background:var(--btn);color:#fff}
+body.dark .btn,body.dark .keys .e,body.dark .feat .btn{color:#10241d}
+.home-featured{margin-top:16px}
+.feature-list{gap:10px}
+.feature-item{border-radius:9px;padding:15px}
+.feature-item .ico,.ico{border-radius:8px}
+.feature-item small{font-size:12px}
+.material-toolbar,.reading-card,.quiz-card,.profile-card{background:var(--card)}
+.chip{border-radius:8px}.tag{border-radius:6px}
+input,textarea,select{background:var(--card);color:var(--ink)}
+@media(max-width:860px){.main,body.mini .main{padding:20px 20px 40px}.top{padding-bottom:16px;margin-bottom:24px}.welcome{padding:0;margin-bottom:24px}.side{background:var(--card);box-shadow:0 12px 40px rgba(0,0,0,.16)}}
+@media(max-width:560px){.main,body.mini .main{padding:16px 16px 36px}.card{padding:19px}.welcome{padding:4px 0 0}.welcome h2{font-size:28px}.welcome p{font-size:14px}.welcome-actions{margin-top:18px}.home-stats{gap:6px}.home-stats .stat{min-height:0;padding:12px 10px}.home-stats .ico{width:30px;height:30px;margin-bottom:9px}.home-stats .stat strong{font-size:18px}.home-stats .mut{font-size:11px;line-height:1.35}.subject-grid{gap:6px}.subject-option{min-height:58px;padding:9px 10px}.section-heading h2{font-size:17px}.feature-item{padding:14px}}
 </style>
 </head>
 <body>
@@ -329,8 +385,8 @@ function shell(){
 }
 const V={
 home(){const tot=MAT.length,pc=Math.round(D.read.length/tot*100);
- return`<section class="welcome"><div class="welcome-copy"><span class="eyebrow">Ruang belajarmu</span><h2>Halo, ${esc(D.name)}. Siap belajar hari ini?</h2><p>Mulai dari topik yang membuatmu penasaran, lalu pelajari dengan caramu sendiri.</p><div class="welcome-actions"><button class="btn" data-g="materi">Jelajahi materi ${ic('arr',16)}</button><button class="btn line" data-g="dashboard">Lihat progres</button></div><div class="feature-summary"><span>${ic('book',15)} Materi interaktif</span><span>${ic('quiz',15)} Latihan kuis</span><span>${ic('bar',15)} Progres belajar</span></div></div></section>
- <div class="grid g3 home-stats"><div class="card stat"><div class="ico c1">${ic('book',22)}</div><div><strong>${D.read.length}/${tot}</strong><span class="mut">Materi dibaca</span></div></div><div class="card stat"><div class="ico c2">${ic('quiz',22)}</div><div><strong>${D.scores.length}</strong><span class="mut">Kuis selesai</span></div></div><div class="card stat"><div class="ico c3">${ic('star',22)}</div><div><strong>${avg()}%</strong><span class="mut">Rata-rata skor</span></div></div></div>
+ return`<section class="welcome"><div class="welcome-copy"><span class="eyebrow">Ruang belajarmu</span><h2>Halo, ${esc(D.name)}. Siap belajar hari ini?</h2><p>Mulai dari topik yang membuatmu penasaran, lalu pelajari dengan caramu sendiri.</p><div class="welcome-actions"><button class="btn" data-g="materi">Jelajahi materi ${ic('arr',16)}</button><button class="btn line" data-g="dashboard">Lihat progres</button></div></div></section>
+ <div class="home-label"><h2>Ringkasan belajar</h2></div><div class="grid g3 home-stats"><div class="card stat"><div class="ico c1">${ic('book',22)}</div><div><strong>${D.read.length}/${tot}</strong><span class="mut">Materi dibaca</span></div></div><div class="card stat"><div class="ico c2">${ic('quiz',22)}</div><div><strong>${D.scores.length}</strong><span class="mut">Kuis selesai</span></div></div><div class="card stat"><div class="ico c3">${ic('star',22)}</div><div><strong>${avg()}%</strong><span class="mut">Rata-rata skor</span></div></div></div>
  <div class="grid g2" style="margin-top:16px"><div class="card"><div class="section-heading"><div><h2>Jelajahi mata pelajaran</h2><p class="mut">Pilih topik untuk mulai belajar.</p></div></div><div class="subject-grid">${SUB.map((s,i)=>`<button class="subject-option" data-f="${i}"><b>${s[0]}</b><small>${MAT.filter(m=>m[0]==i).length} materi</small></button>`).join('')}</div></div>
  <div class="grid" style="align-content:start"><div class="card feat"><div><span class="eyebrow" style="color:#d7e6fa">Latihan hari ini</span><h2>Seberapa jauh kamu paham?</h2><p>Uji pemahamanmu dalam 8 soal singkat.</p></div><button class="btn" data-g="quiz">Mulai kuis ${ic('arr',16)}</button></div>
  <div class="card"><h3>Progres belajar</h3><div class="bar"><span style="width:${pc}%"></span></div><p class="mut">${pc}% materi sudah kamu baca</p></div></div></div>
