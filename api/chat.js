@@ -120,4 +120,5 @@ module.exports = async (req, res) => {
   } catch (e) {
     const timeout = e && (e.name === 'TimeoutError' || e.name === 'AbortError');
     return res.status(504).json({ error: timeout ? 'timeout' : 'network', detail: timeout ? 'Gemini terlalu lama menjawab' : 'Gagal menghubungi Gemini' });
-  };
+  }
+};
